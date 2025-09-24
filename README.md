@@ -1,36 +1,56 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 Learnifi  
 
-## Getting Started
+Learnifi is a **Next.js-based Learning Management System (LMS)** designed for smooth, interactive, and scalable online learning experiences.  
+Built with **TypeScript + Next.js**, it offers a modern platform for creating, managing, and tracking courses, assignments, and student progress.  
 
-First, run the development server:
+🌐 Live Demo: [learnifi-two.vercel.app](https://learnifi-two.vercel.app)  
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## ✨ Features
+- 🏫 Course creation & management  
+- 👩‍🎓 Student registration & progress tracking  
+- 📚 Interactive lessons & quizzes  
+- 📊 Analytics & reporting dashboards  
+- 🌙 Dark mode support  
+- 🔒 Secure authentication & user roles  
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠 Tech Stack
+- **Frontend**: Next.js, TypeScript, React  
+- **Styling**: CSS, Tailwind  
+- **Database**: Prisma ORM  
+- **Deployment**: Vercel  
+- **Others**: Custom hooks, reusable components, middleware  
 
-## Learn More
+---
+## 📂 Project Structure
+/app          → Core application code & pages  
+/components   → Reusable UI components  
+/hooks        → Custom React hooks  
+/lib          → Libraries & helper functions  
+/prisma       → Database schema & migrations  
+/public       → Static assets  
+/scripts      → Utility scripts  
 
-To learn more about Next.js, take a look at the following resources:
+## 📦 Deployment
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+This project is deployed on Vercel for fast, production-ready hosting.
+Check it out here 👉 learnifi-two.vercel.app
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🤝 Contributing
 
-## Deploy on Vercel
+Contributions, issues, and feature requests are welcome!
+Feel free to fork this repo and submit a PR.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📧 Contact
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+For inquiries or collaboration opportunities, reach out at:
+amit.agarwal@ciphercru.com
+
+## 📜 License
+
+This project is licensed under the MIT License.
+
+# ⭐ If you find this project useful, don’t forget to give it a star!
